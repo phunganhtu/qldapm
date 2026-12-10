@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo - Siêu thị điện máy thông minh</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="login" class="hide">
+  <form id="loginForm" autocomplete="on">
+    <h2>🏬 Siêu thị điện máy</h2>
+    <p class="mu sm">Đăng nhập tài khoản quản trị để dùng demo.</p>
+    <label for="lu">Tên đăng nhập</label><input id="lu" name="username" autocomplete="username" required>
+    <label for="lp">Mật khẩu</label><input id="lp" name="password" type="password" autocomplete="current-password" required>
+    <div id="loginErr" class="ferr"></div>
+    <p><button class="b" type="submit" style="width:100%">Đăng nhập</button></p>
+  </form>
+</div>
+<header>
+  <h1>🏬 Siêu thị điện máy thông minh <span class="sm" style="opacity:.7">- Demo (Node.js + SQLite)</span></h1>
+  <span class="who" id="who"></span>
+  <button type="button" id="logout">Đăng xuất</button>
+</header>
+<div class="layout"><nav id="nav"></nav><main id="main"></main></div>
+<div id="modal"></div>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
